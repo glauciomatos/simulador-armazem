@@ -1,0 +1,50 @@
+:root { --azul: #1f6fb2; --texto: #1d2329; --cinza: #5b6670; --claro: #eef2f5; --borda: #cfd7de; --verde: #1e8e3e; --vermelho: #c62828; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-size: 18px; color: var(--texto); background: #fff; }
+main { max-width: 640px; margin: 0 auto; padding: 16px 16px 72px; }
+h1 { font-size: 1.5rem; margin: .3em 0; }
+h2 { font-size: 1.2rem; margin: 1em 0 .4em; }
+p { line-height: 1.45; }
+.topo { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: .9rem; color: var(--cinza); border-bottom: 1px solid var(--borda); padding-bottom: 8px; }
+.progresso { font-size: .9rem; color: var(--cinza); margin-top: 8px; }
+.explica { background: var(--claro); border-left: 4px solid var(--azul); padding: 10px 12px; border-radius: 4px; font-size: 1rem; }
+button { font: inherit; font-size: 1.05rem; padding: 14px 16px; border-radius: 10px; border: 1px solid var(--borda); background: #fff; color: var(--texto); cursor: pointer; min-height: 52px; }
+button.principal { background: var(--azul); border-color: var(--azul); color: #fff; font-weight: 600; width: 100%; font-size: 1.2rem; min-height: 64px; }
+button.escolhido { background: var(--azul); color: #fff; border-color: var(--azul); }
+button:disabled { opacity: .5; }
+.botoes { display: grid; gap: 10px; margin: 16px 0; }
+.botoes.dois { grid-template-columns: 1fr 1fr; }
+.grupos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 8px 0 16px; }
+label { display: block; font-weight: 600; margin: 12px 0 6px; }
+input, select { font: inherit; width: 100%; padding: 12px; border: 1px solid var(--borda); border-radius: 8px; background: #fff; }
+.erro-form { color: var(--vermelho); font-weight: 600; }
+ul.pend { padding-left: 1.2em; } ul.pend li { margin: 4px 0; }
+table { width: 100%; border-collapse: collapse; font-size: 1rem; }
+th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--borda); vertical-align: top; }
+.cartao { border: 1px solid var(--borda); border-radius: 10px; padding: 12px; margin: 10px 0; }
+.etiqueta { display: inline-block; font-size: .8rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: var(--texto); color: #fff; }
+.urgente { background: #fff; border: 2px solid var(--texto); padding: 10px 12px; border-radius: 8px; font-weight: 700; }
+.historico { font-size: .95rem; color: var(--cinza); padding-left: 1.2em; }
+.historico li { margin: 4px 0; }
+.historico li.ok { color: var(--verde); } .historico li.nao { color: var(--vermelho); }
+.ok-txt { color: var(--verde); font-weight: 600; } .nao-txt { color: var(--vermelho); font-weight: 600; }
+#aviso { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 24px; text-align: center; color: #fff; font-size: 1.4rem; font-weight: 600; z-index: 30; gap: 12px; }
+#aviso[hidden] { display: none; }
+#aviso.certo { background: var(--verde); } #aviso.errado { background: var(--vermelho); } #aviso.neutro { background: #37424d; }
+#aviso .simbolo { font-size: 4rem; line-height: 1; }
+#aviso .toque { font-size: .9rem; font-weight: 400; opacity: .9; }
+#modal { position: fixed; inset: 0; background: rgba(0,0,0,.55); display: flex; align-items: flex-end; justify-content: center; z-index: 20; }
+#modal[hidden] { display: none; }
+#modal .caixa { background: #fff; width: 100%; max-width: 640px; border-radius: 16px 16px 0 0; padding: 16px; max-height: 90vh; overflow: auto; }
+.leitor { width: 100%; min-height: 260px; background: #000; border-radius: 8px; overflow: hidden; }
+.carregando { color: var(--cinza); }
+.nota-grande { font-size: 3rem; font-weight: 700; color: var(--azul); margin: .2em 0; }
+/* Painel */
+main.painel { max-width: 1100px; }
+.grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+.abas { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0; }
+.abas button { min-height: 44px; padding: 8px 14px; font-size: 1rem; }
+.check { display: flex; align-items: center; gap: 8px; font-weight: 400; margin: 6px 0; }
+.check input { width: auto; }
+.linha { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; }
+.trocar-tela { position: fixed; right: 8px; bottom: 8px; min-height: 40px; padding: 6px 12px; font-size: .85rem; background: #fff; z-index: 10; box-shadow: 0 1px 4px rgba(0,0,0,.2); }
